@@ -1,0 +1,34 @@
+{
+  "options": [
+    {
+      "name": "City Taxi (metered)",
+      "base": 3.5,
+      "perKm": 1.1,
+      "perMin": 0.25,
+      "bookingFee": 0,
+      "surge": 1.0,
+      "distanceKm": 8.4,
+      "minutes": 22
+    },
+    {
+      "name": "RideApp Standard",
+      "base": 1.8,
+      "perKm": 0.95,
+      "perMin": 0.18,
+      "bookingFee": 1.2,
+      "surge": 1.4,
+      "distanceKm": 8.4,
+      "minutes": 22
+    },
+    {
+      "name": "Premium Sedan",
+      "base": 6.0,
+      "perKm": 1.9,
+      "perMin": 0.4,
+      "bookingFee": 2.0,
+      "surge": 1.2,
+      "distanceKm": 8.4,
+      "minutes": 22
+    }
+  ]
+}
